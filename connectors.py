@@ -1,0 +1,107 @@
+def fetch_profiles():
+    return [
+        {
+            "name": "Dr. Emily Carter",
+            "title": "Director of Toxicology",
+            "company": "NovaBio",
+            "person_location": "Remote - Colorado",
+            "hq": "Boston",
+            "email": "ecarter@novabio.com",
+            "linkedin": "linkedin.com/in/emilycarter",
+            "funding_stage": "Series B",
+            "uses_invitro": True,
+            "open_to_nams": True,
+            "recent_liver_paper": True
+        },
+        {
+            "name": "Alex Chen",
+            "title": "Junior Scientist",
+            "company": "EarlyGen",
+            "person_location": "San Diego",
+            "hq": "San Diego",
+            "email": "achen@earlygen.ai",
+            "linkedin": "linkedin.com/in/alexchen",
+            "funding_stage": "Seed",
+            "uses_invitro": False,
+            "open_to_nams": False,
+            "recent_liver_paper": False
+        },
+        {
+            "name": "Alaxander Rian",
+            "title": "Director of Toxicology",
+            "company": "NovaBio",
+            "person_location": "Remote - Colorado",
+            "hq": "Boston",
+            "email": "ecarter@novabio.com",
+            "linkedin": "linkedin.com/in/emilycarter",
+            "funding_stage": "Series B",
+            "uses_invitro": True,
+            "open_to_nams": True,
+            "recent_liver_paper": True
+        },
+        {
+            "name": "Kelvin Jonas",
+            "title": "Junior Scientist",
+            "company": "EarlyGen",
+            "person_location": "San Diego",
+            "hq": "San Diego",
+            "email": "achen@earlygen.ai",
+            "linkedin": "linkedin.com/in/alexchen",
+            "funding_stage": "Seed",
+            "uses_invitro": False,
+            "open_to_nams": False,
+            "recent_liver_paper": False
+        },
+        {
+            "name": "Herlin Clue",
+            "title": "Director of Toxicology",
+            "company": "NovaBio",
+            "person_location": "Remote - Colorado",
+            "hq": "Boston",
+            "email": "ecarter@novabio.com",
+            "linkedin": "linkedin.com/in/emilycarter",
+            "funding_stage": "Series B",
+            "uses_invitro": True,
+            "open_to_nams": True,
+            "recent_liver_paper": True
+        },
+        {
+            "name": "Kristian",
+            "title": "Junior Scientist",
+            "company": "EarlyGen",
+            "person_location": "San Diego",
+            "hq": "San Diego",
+            "email": "achen@earlygen.ai",
+            "linkedin": "linkedin.com/in/alexchen",
+            "funding_stage": "Seed",
+            "uses_invitro": False,
+            "open_to_nams": False,
+            "recent_liver_paper": False
+        },
+        {
+            "name": "Karter Joe",
+            "title": "Director of Toxicology",
+            "company": "NovaBio",
+            "person_location": "Remote - Colorado",
+            "hq": "Boston",
+            "email": "ecarter@novabio.com",
+            "linkedin": "linkedin.com/in/emilycarter",
+            "funding_stage": "Series B",
+            "uses_invitro": True,
+            "open_to_nams": True,
+            "recent_liver_paper": True
+        },
+        {
+            "name": "Edin Elin",
+            "title": "Junior Scientist",
+            "company": "EarlyGen",
+            "person_location": "San Diego",
+            "hq": "San Diego",
+            "email": "achen@earlygen.ai",
+            "linkedin": "linkedin.com/in/alexchen",
+            "funding_stage": "Seed",
+            "uses_invitro": False,
+            "open_to_nams": False,
+            "recent_liver_paper": False
+        }
+    ]
